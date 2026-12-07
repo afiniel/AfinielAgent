@@ -23,12 +23,13 @@ It doesn't just answer. With its tools it searches your documents and the web, d
 ## Features
 
 - **Afiniel AI**: choose, start and stop AI models in one panel. Afiniel shows whether a model fits your PC and its download size before anything is downloaded, and shows the model's speed and your graphics card use while it answers.
-- **Smart answers**: friendly, direct replies that look things up or calculate instead of guessing. Four modes: Everyday, Explain, Build and Investigate.
+- **Afiniel Intelligence**: friendly, direct replies that look things up or calculate instead of guessing. Six modes (Everyday, Explain, Build, Investigate, Research and Security), each with its own depth of thinking, tools and a **thinking budget** so a slow PC never thinks for minutes. Set the budget per chat or per agent too.
 - **Documents**: attach PDF, Word, Excel, PowerPoint and other files, or add whole folders of documents or code that Afiniel can search and quote.
 - **Folder access**: let Afiniel read chosen folders and, if you allow it, save files (it keeps the old version) and run PowerShell (Windows shows you every command first).
-- **Tools and add-ons**: calculator, clock, memory, web search through your own SearXNG, and MCP add-ons from a built-in catalog. Turn any tool on or off.
-- **Agents**: save specialist assistants with their own model, instructions and tools.
-- **Coding workspace**: edit, preview and download generated code, and run JavaScript in a safe sandbox.
+- **Tools and add-ons**: calculator, clock, memory, web search through your own SearXNG, and MCP add-ons from a built-in catalog. Attach an add-on's files or use its ready-made prompts from the **MCP library**, and answer questions from Afiniel or an add-on right above the message box. Turn any tool on or off.
+- **Agents and skills**: save specialist assistants with their own model, instructions, tools and skills (reusable instruction packs).
+- **Workspaces**: group chats with shared instructions and reference files.
+- **Code window**: edit, preview and download generated code, and run Python, JavaScript, TypeScript and SQL in a safe sandbox with no network. Afiniel can test its own code there.
 - **Pictures**: make pictures on your own PC with Strata's image model.
 - **Share with others**: server mode lets family or colleagues use your PC's models from their browser, each with their own private chats, with accounts, roles, limits, single sign-on, two-factor sign-in and passkeys.
 - **Easy to use**: a warm dark and light look, a three-step start, problems explained in plain words with the button that fixes them, and a Help window with keyboard shortcuts.
@@ -63,7 +64,7 @@ Strata on another computer? Enter its address (for example `http://192.168.1.20:
 
 Afiniel updates itself: when a new version is out it downloads in the background and shows **Restart to update**. Your chats and settings are kept.
 
-Coming from 1.1.x? Version 1.3.0 uses Strata instead of LM Studio and needs a graphics card from the list above. Chats from 1.1.x are not shown in 1.3.0, but they are not deleted: they stay in `%APPDATA%\Afiniel Agent`. Blender 3D modelling is not part of 1.3.0.
+Coming from 1.3.0 and some chats are missing? Install 1.3.1: on its first start it brings them back (after a backup). Coming from 1.1.x? Since 1.3.0, Afiniel uses Strata instead of LM Studio and needs a graphics card from the list above. Chats from 1.1.x are not shown, but they are not deleted: they stay in `%APPDATA%\Afiniel Agent`. Blender 3D modelling is no longer included.
 
 ## Privacy
 
