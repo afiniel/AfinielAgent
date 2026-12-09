@@ -12,11 +12,11 @@
   <a href="../../releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/afiniel/AfinielAgent?style=for-the-badge&color=ff7a1a&label=download"></a>
   <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/afiniel/AfinielAgent/total?style=for-the-badge&color=444"></a>
   <a href="https://discord.gg/gYVgvsbApp"><img alt="Join the Afiniel Discord" src="https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://github.com/sponsors/afiniel"><img alt="Sponsor Afiniel on GitHub" src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+  <a href="https://github.com/sponsors/afiniel"><img alt="Sponsor Afiniel on GitHub" src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>⬇ Download for Windows</strong></a> ·
+  <a href="../../releases/latest"><strong>Download for Windows</strong></a> ·
   <a href="#documentation"><strong>Read the docs</strong></a> ·
   <a href="https://discord.gg/gYVgvsbApp"><strong>Join the Discord</strong></a> ·
   <a href="https://github.com/sponsors/afiniel"><strong>Become a sponsor</strong></a>
@@ -33,12 +33,12 @@ sign-up, and your chats are saved only on your PC.
 
 | | |
 | --- | --- |
-| 🔒 **Private by design** | Chats, memories and settings stay in a database on your PC. Nothing goes to a cloud model. |
-| 🧠 **Six thinking modes** | Everyday, Explain, Build, Investigate, Research and Security. Each sets how deeply Afiniel thinks and which tools it keeps ready. |
-| 🛠️ **Real tools** | Calculator, web search, your documents, an offline code sandbox, folder access and MCP servers. Anything that acts outside the chat asks you first. |
-| 💾 **Remembers what matters** | Memory for every chat or only one agent or workspace, with an optional switch that lets Afiniel learn lasting facts on its own. |
-| 📁 **Organized work** | Workspaces with shared instructions and files, saved agents, skills, forks and temporary chats. |
-| 👨‍👩‍👧 **Share with your people** | Optional server mode lets family or a team use your models from their browser, each with private chats. |
+| **Private by design** | Chats, memories and settings stay in a database on your PC. Nothing goes to a cloud model. |
+| **Six thinking modes** | Everyday, Explain, Build, Investigate, Research and Security. Each sets how deeply Afiniel thinks and which tools it keeps ready. |
+| **Real tools** | Calculator, web search, your documents, an offline code sandbox, folder access and MCP servers. Anything that acts outside the chat asks you first. |
+| **Remembers what matters** | Memory for every chat or only one agent or workspace, with an optional switch that lets Afiniel learn lasting facts on its own. |
+| **Organized work** | Workspaces with shared instructions and files, saved agents, skills, forks and temporary chats. |
+| **Share with your people** | Optional server mode lets family or a team use your models from their browser, each with private chats. |
 
 ## What's new in 1.3.2
 
@@ -80,7 +80,7 @@ listed).
 ## Documentation
 
 <details>
-<summary><strong>🚀 Getting started</strong></summary>
+<summary><strong>Getting started</strong></summary>
 
 - The start screen shows **Get started in three steps**: check this PC, start Strata, pick a model.
 - Choose an **Afiniel Intelligence** mode (Everyday is the default), type your message and press **Enter**.
@@ -92,7 +92,7 @@ listed).
 </details>
 
 <details>
-<summary><strong>⚙️ Afiniel AI and Strata (the engine)</strong></summary>
+<summary><strong>Afiniel AI and Strata (the engine)</strong></summary>
 
 - **Afiniel AI** in the top bar is where the engine lives: whether this PC fits, start, stop or switch
   models, the models on this PC with their disk use, pictures, speed settings and web search.
@@ -107,7 +107,7 @@ listed).
 </details>
 
 <details>
-<summary><strong>🧭 Afiniel Intelligence modes</strong></summary>
+<summary><strong>Afiniel Intelligence modes</strong></summary>
 
 | Mode | Best for |
 | --- | --- |
@@ -124,7 +124,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>💬 Chats: fork, temporary chats and Compact chat</strong></summary>
+<summary><strong>Chats: fork, temporary chats and Compact chat</strong></summary>
 
 - **Edit** or **regenerate** a message and switch between versions with `‹ 1 / 2 ›`.
 - **Fork** under any message opens a new chat with everything up to that message. The original stays as it was.
@@ -136,7 +136,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>🧠 Memory</strong></summary>
+<summary><strong>Memory</strong></summary>
 
 - Say "Remember that…" or "Forget that…" in chat, or add facts yourself in **Memory**.
 - Facts can be for **every chat**, **one agent** or **one workspace**, with categories, search and editing.
@@ -147,7 +147,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>📁 Workspaces, agents and skills</strong></summary>
+<summary><strong>Workspaces, agents and skills</strong></summary>
 
 - **Workspaces** group chats with shared instructions, up to 10 reference files and a choice of
   skills. Export a copy to share it.
@@ -159,7 +159,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>🛠️ Tools, MCP servers and approvals</strong></summary>
+<summary><strong>Tools, MCP servers and approvals</strong></summary>
 
 - With **Tools** on, the model can use a calculator, the date and time, memory, your earlier chats and,
   with **Search** on, the web.
@@ -173,7 +173,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>📄 Files, folders and the code sandbox</strong></summary>
+<summary><strong>Files, folders and the code sandbox</strong></summary>
 
 - **Attach** pictures and up to 10 files per message: text, code, PDF, Word, Excel, PowerPoint,
   OpenDocument and RTF.
@@ -186,7 +186,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>👨‍👩‍👧 Server mode (share Afiniel on your network)</strong></summary>
+<summary><strong>Server mode (share Afiniel on your network)</strong></summary>
 
 - Turn on **Settings → Accounts → Server mode**, create your admin account and add users. Others open
   the address in a browser and get their own private chats.
@@ -199,7 +199,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>⌨️ Keyboard shortcuts</strong></summary>
+<summary><strong>Keyboard shortcuts</strong></summary>
 
 | Shortcut | Does |
 | --- | --- |
@@ -217,7 +217,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>🔐 Privacy and where your data is</strong></summary>
+<summary><strong>Privacy and where your data is</strong></summary>
 
 - Chats, memories, agents and settings are in a MongoDB database that Afiniel runs on your PC only
   (`%APPDATA%\Afiniel Agent`), reachable only from this PC and protected with its own password.
@@ -228,7 +228,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 </details>
 
 <details>
-<summary><strong>🩺 Troubleshooting</strong></summary>
+<summary><strong>Troubleshooting</strong></summary>
 
 - **"No model running"**: open **Afiniel AI** and start a model, or enter the address of Strata on another PC.
 - **This PC can't run Strata**: Afiniel tells you so. Use Strata on another computer or an Afiniel server.
@@ -248,11 +248,11 @@ Found a bug? [Open an issue](../../issues).
 ## Support Afiniel
 
 Afiniel is free. If it is useful to you, please consider
-**[sponsoring the project on GitHub](https://github.com/sponsors/afiniel)** ❤️. It helps keep new
+**[sponsoring the project on GitHub](https://github.com/sponsors/afiniel)**. It helps keep new
 versions coming.
 
 <p align="center">
-  <a href="https://github.com/sponsors/afiniel"><img alt="Sponsor Afiniel on GitHub" src="https://img.shields.io/badge/Sponsor%20on%20GitHub-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+  <a href="https://github.com/sponsors/afiniel"><img alt="Sponsor Afiniel on GitHub" src="https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
   <a href="https://discord.gg/gYVgvsbApp"><img alt="Join the Afiniel Discord" src="https://img.shields.io/badge/Join%20the%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
