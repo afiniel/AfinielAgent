@@ -42,7 +42,10 @@ sign-up, and your chats are saved only on your PC.
 
 ## News
 
-- **December 9, 2026: Afiniel Agent 1.3.2 is out.** Fork any message into a new chat, temporary chats
+- **December 9, 2026: Afiniel Agent 1.3.3 is out.** Auto Intelligence picks the right mode for every
+  message by itself, independent searches and files now run at the same time, and a new Ember glass
+  look with a living start screen where the fox types along with you. [Release notes](../../releases/tag/v1.3.3).
+- **December 9, 2026: 1.3.2.** Fork any message into a new chat, temporary chats
   that are never saved, long chats that stay sharp (Compact chat), smarter memory, web search with no
   setup, the Strata terminal, a safe tools catalog, a faster start and a Shared library for server
   mode. [Release notes](../../releases/tag/v1.3.2).
@@ -102,10 +105,10 @@ Step by step: [Installation](../../wiki/Installation) and [Getting Started](../.
 What is being worked on and what may come next. Plans can change; ideas and votes are welcome in the
 [Discord](https://discord.gg/gYVgvsbApp).
 
-**Now (1.3.3)**
+**Now (1.3.4)**
 - [ ] List Afiniel in winget.
 - [ ] More testing of the installer on fresh and slower PCs.
-- [ ] Small fixes and polish from feedback on 1.3.2.
+- [ ] Small fixes and polish from feedback on 1.3.3.
 
 **Next**
 - [ ] Talk with Afiniel by voice in a continuous conversation (dictation and read-aloud already work).
@@ -120,6 +123,7 @@ What is being worked on and what may come next. Plans can change; ideas and vote
 - [ ] An API key for your own scripts and apps.
 
 **Recently done**
+- [x] Auto Intelligence, tools that run together and the Ember glass look (1.3.3)
 - [x] Fork, temporary chats and Compact chat (1.3.2)
 - [x] Smarter memory and web search with no setup (1.3.2)
 - [x] Strata terminal and the safe tools catalog (1.3.2)
