@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="180" alt="The orange Afiniel fox working at a tiny computer">
+  <img src="logo.png" width="220" alt="The orange Afiniel fox typing at a tiny computer">
 </p>
 
 <h1 align="center">Afiniel Agent</h1>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/afiniel/AfinielAgent?style=for-the-badge&color=ff7a1a&label=download"></a>
-  <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/afiniel/AfinielAgent/total?style=for-the-badge&color=444"></a>
+  <a href="../../releases"><img alt="Installer downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fafiniel%2FAfinielAgent%2Fmaster%2Fdownloads.json&style=for-the-badge"></a>
   <a href="../../wiki"><img alt="Read the wiki" src="https://img.shields.io/badge/docs-wiki-444?style=for-the-badge"></a>
   <a href="https://discord.gg/gYVgvsbApp"><img alt="Join the Afiniel Discord" src="https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://github.com/sponsors/afiniel"><img alt="Sponsor Afiniel on GitHub" src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
@@ -109,6 +109,7 @@ What is being worked on and what may come next. Plans can change; ideas and vote
 - [ ] List Afiniel in winget.
 - [ ] More testing of the installer on fresh and slower PCs.
 - [ ] Small fixes and polish from feedback on 1.3.3.
+- [x] Change one part of a file after you approve it, faster tool steps, live reasoning and smarter Auto mode (ready for 1.3.4).
 
 **Next**
 - [ ] Talk with Afiniel by voice in a continuous conversation (dictation and read-aloud already work).
