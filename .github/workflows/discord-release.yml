@@ -1,0 +1,58 @@
+# Posts a release's own notes to the Afiniel Discord (#announcements) when it is published.
+# The webhook address is the repository secret DISCORD_WEBHOOK_URL (never written in this file).
+# Run it by hand (Actions > Release notes to Discord > Run workflow) to post an existing release.
+name: Release notes to Discord
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to post, for example v1.3.3"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post the release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WEBHOOK}" ]; then
+            echo "::error::Add the repository secret DISCORD_WEBHOOK_URL first."
+            exit 1
+          fi
+          gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${TAG}" > release.json
+          # Discord shows at most 4,096 characters in a card; longer notes end with a link.
+          # The first heading repeats the release name, which is already the card title.
+          jq '
+            (.name // .tag_name) as $name
+            | ((.body // "")
+                | gsub("\r"; "")
+                | gsub("<!--[^>]*-->"; "")
+                | sub("^[ \n]*#+ [^\n]*\n+"; "")) as $raw
+            | (if ($raw | length) > 3900 then $raw[0:3900] + "\n\n..." else $raw end) as $notes
+            | {
+                username: "Afiniel Agent",
+                avatar_url: "https://raw.githubusercontent.com/afiniel/AfinielAgent/master/logo.png",
+                allowed_mentions: { parse: [] },
+                embeds: [{
+                  title: ("New release: " + $name),
+                  url: .html_url,
+                  color: 16742938,
+                  description: ($notes + "\n\n**[Download and full notes](" + .html_url + ")**"),
+                  timestamp: .published_at
+                }]
+              }
+          ' release.json > payload.json
+          echo "Card text: $(jq -r '.embeds[0].description | length' payload.json) characters"
+          curl --fail-with-body -sS -H "Content-Type: application/json" -d @payload.json "${WEBHOOK}?wait=true" > /dev/null
+          echo "Posted ${TAG} to Discord."
