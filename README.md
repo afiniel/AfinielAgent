@@ -62,7 +62,7 @@ Older versions are on the [releases page](../../releases).
 | | |
 | --- | --- |
 | **Private by design** | Chats, memories and settings stay in a database on your PC. Your messages go only to your own Strata. |
-| **Six thinking modes** | Everyday, Explain, Build, Investigate, Research and Security. Each sets how deeply Afiniel thinks and which tools it keeps ready. |
+| **Thinks on its own** | Auto Intelligence picks Everyday, Explain, Build, Investigate, Research or Security for every message, so simple questions are answered right away and big tasks get deep thinking. |
 | **Real tools** | Calculator, web search, your documents, an offline code sandbox, folder access and MCP servers. Anything that acts outside the chat asks you first. |
 | **Remembers what matters** | Memory for every chat or only one agent or workspace, with optional automatic learning. |
 | **Organized work** | Workspaces with shared instructions and files, saved agents, skills, forks and temporary chats. |
