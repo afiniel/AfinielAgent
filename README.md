@@ -42,7 +42,10 @@ sign-up, and your chats are saved only on your PC.
 
 ## News
 
-- **December 9, 2026: Afiniel Agent 1.3.3 is out.** Auto Intelligence picks the right mode for every
+- **December 9, 2026: Afiniel Agent 1.3.4 is out.** Afiniel can change just one part of a file after
+  you approve it, lookups run together even when a change follows, models that think inside their
+  answer show it live, and Auto mode reads attached files. [Release notes](../../releases/tag/v1.3.4).
+- **December 9, 2026: 1.3.3.** Auto Intelligence picks the right mode for every
   message by itself, independent searches and files now run at the same time, and a new Ember glass
   look with a living start screen where the fox types along with you. [Release notes](../../releases/tag/v1.3.3).
 - **December 9, 2026: 1.3.2.** Fork any message into a new chat, temporary chats
@@ -105,11 +108,10 @@ Step by step: [Installation](../../wiki/Installation) and [Getting Started](../.
 What is being worked on and what may come next. Plans can change; ideas and votes are welcome in the
 [Discord](https://discord.gg/gYVgvsbApp).
 
-**Now (1.3.4)**
+**Now (1.3.5)**
 - [ ] List Afiniel in winget.
 - [ ] More testing of the installer on fresh and slower PCs.
-- [ ] Small fixes and polish from feedback on 1.3.3.
-- [x] Change one part of a file after you approve it, faster tool steps, live reasoning and smarter Auto mode (ready for 1.3.4).
+- [ ] Small fixes and polish from feedback on 1.3.4.
 
 **Next**
 - [ ] Talk with Afiniel by voice in a continuous conversation (dictation and read-aloud already work).
@@ -124,6 +126,7 @@ What is being worked on and what may come next. Plans can change; ideas and vote
 - [ ] An API key for your own scripts and apps.
 
 **Recently done**
+- [x] Edit part of a file, faster tool steps, live reasoning and smarter Auto mode (1.3.4)
 - [x] Auto Intelligence, tools that run together and the Ember glass look (1.3.3)
 - [x] Fork, temporary chats and Compact chat (1.3.2)
 - [x] Smarter memory and web search with no setup (1.3.2)
