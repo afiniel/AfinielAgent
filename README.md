@@ -18,6 +18,7 @@
 <p align="center">
   <a href="../../releases/latest"><strong>Download for Windows</strong></a> ·
   <a href="#documentation"><strong>Read the docs</strong></a> ·
+  <a href="../../wiki"><strong>Wiki</strong></a> ·
   <a href="https://discord.gg/gYVgvsbApp"><strong>Join the Discord</strong></a> ·
   <a href="https://github.com/sponsors/afiniel"><strong>Become a sponsor</strong></a>
 </p>
@@ -242,6 +243,7 @@ Each mode has a **thinking budget** (tokens or seconds) for reasoning models. Ch
 
 ## Community
 
+Guides, troubleshooting and FAQ are in the **[wiki](../../wiki)**.
 Questions, ideas, or want to show what you built? **[Join the Afiniel Discord](https://discord.gg/gYVgvsbApp)**.
 Found a bug? [Open an issue](../../issues).
 
